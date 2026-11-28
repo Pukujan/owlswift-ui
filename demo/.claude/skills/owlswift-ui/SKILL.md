@@ -9,14 +9,15 @@ This project was set up from the `owlswift` shadcn registry. Build with its comp
 
 ## Components
 
-- Use the installed components in `components/ui/` (button, card, badge, input, textarea, tabs, dialog, select) before writing your own.
-- Add more with `npx shadcn@latest add <name>`. Components from the stock shadcn registry pick up the theme tokens but not the slab edges: give their outer surface `edge border-ink shadow-slab-md` (popovers, menus, sheets) or `edge border-input` (fields).
+- Use the installed components in `components/ui/` (button, card, badge, input, textarea, tabs, dialog, select, progress, checkbox) before writing your own.
+- Add more with `npx shadcn@latest add <name>`. Components from the stock shadcn registry pick up the theme tokens but not the slab edges. Make them slabs by editing the new file in `components/ui/`, not by passing classes at the call site: replace its `border` with `edge` and its border colour with `border-ink` (surfaces) or `border-input` (fields), add `shadow-slab-md` to floating surfaces (popovers, menus, sheets), and swap `rounded-full` / `rounded-4xl` and soft `shadow-*` for the slab ones. Don't pass `edge` next to a `border` class; they fight.
 - Read `npx shadcn@latest docs <component>` for structure before composing.
 
 ## Tokens (never literal colours)
 
 - Surfaces: `bg-background` (page), `bg-card`, `bg-popover`, `bg-muted`. Text: `text-foreground`, `text-muted-foreground`.
 - Accent: `bg-primary text-primary-foreground`; second accent `text-accent-2` (sub-heads, highlighted words).
+- Outcomes: `bg-success text-success-foreground` (right, done), `bg-destructive text-destructive-foreground` (wrong, failed).
 - Edges: `edge` (width) + `border-ink` (inked edge) or `border-input` (fields).
 - Shadows: `shadow-slab-sm` (buttons), `shadow-slab-md` (cards, popovers), `shadow-slab-lg` (dialogs). These are hard offset shadows, not blurs.
 - Colour blocks: put `tone-1` ... `tone-6` on a card to fill it with a flat block colour; text and accent inside re-point automatically.
@@ -29,6 +30,19 @@ This project was set up from the `owlswift` shadcn registry. Build with its comp
 - Flat colour. No decorative gradients, no glass, no glow, no left-border accent cards.
 - No emoji anywhere. Icons from `lucide-react` (`strokeWidth` 1.6-1.8), and an icon instead of a word wherever the icon carries the meaning.
 - Text on a colour block uses that block's ink.
+
+## States
+
+Every state stays a readable slab. Never fade a control or its text with `opacity-*`.
+
+- Disabled: the `Button` already turns into a flat muted slab (`bg-muted text-muted-foreground`, no shadow). Use the `disabled` prop; don't restyle it.
+- Pressable slabs (options, tiles, rows) use the button feel: `edge border-ink bg-card shadow-slab-sm`, lift on hover, press into the shadow on `active` (`active:translate-x-0.5 active:translate-y-0.5 active:shadow-none`).
+- Selected: fill it, `bg-primary text-primary-foreground`, and keep the shadow.
+- After an answer is checked: the right one turns `bg-success text-success-foreground`, a wrong pick `bg-destructive text-destructive-foreground`, and the rest stay at full ink with `shadow-none`. Mark right and wrong with an icon (`CheckIcon`, `XIcon`) as well as colour.
+- Feedback is a slab, not loose text: a card in the outcome colour with an icon and a short phrase, sitting above the primary action.
+- The primary action follows the outcome: after a right answer it moves forward (Continue, Next); retry is offered only after a wrong one. If there is nowhere to go yet, the action still says what comes next.
+- Done items (ticked habits, finished steps) keep readable text: `text-muted-foreground` with `line-through` at most, never fainter.
+- Every mark carries its meaning: a row of day tiles shows the day letters, a number with an icon is a labelled badge (`5 day streak`) or sits behind an (i).
 
 ## No bloat
 

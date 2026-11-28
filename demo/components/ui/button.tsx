@@ -3,21 +3,21 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "cn"
 
 const buttonVariants = cva(
-  "group/button inline-flex shrink-0 items-center justify-center rounded-lg edge border-transparent bg-clip-padding font-button text-sm font-semibold whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+  "group/button inline-flex shrink-0 items-center justify-center rounded-lg edge border-transparent bg-clip-padding font-button text-sm font-semibold whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
   {
     variants: {
       variant: {
         default:
-          "border-ink bg-primary text-primary-foreground shadow-slab-sm hover:-translate-x-px hover:-translate-y-px hover:shadow-slab-md active:translate-x-0.5 active:translate-y-0.5 active:shadow-none",
+          "border-ink bg-primary text-primary-foreground shadow-slab-sm hover:-translate-x-px hover:-translate-y-px hover:shadow-slab-md active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:border-ink disabled:bg-muted disabled:text-muted-foreground disabled:shadow-none disabled:translate-0",
         outline:
-          "border-ink bg-card text-card-foreground shadow-slab-sm hover:bg-muted aria-expanded:bg-muted active:translate-x-0.5 active:translate-y-0.5 active:shadow-none",
+          "border-ink bg-card text-card-foreground shadow-slab-sm hover:bg-muted aria-expanded:bg-muted active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:border-ink disabled:bg-muted disabled:text-muted-foreground disabled:shadow-none disabled:translate-0",
         secondary:
-          "border-ink bg-secondary text-secondary-foreground hover:bg-[color-mix(in_oklch,var(--secondary),var(--foreground)_8%)] aria-expanded:bg-secondary aria-expanded:text-secondary-foreground",
+          "border-ink bg-secondary text-secondary-foreground hover:bg-[color-mix(in_oklch,var(--secondary),var(--foreground)_8%)] aria-expanded:bg-secondary aria-expanded:text-secondary-foreground disabled:border-ink disabled:bg-muted disabled:text-muted-foreground disabled:shadow-none disabled:translate-0",
         ghost:
-          "hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:hover:bg-muted/50",
+          "hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:hover:bg-muted/50 disabled:text-muted-foreground",
         destructive:
-          "border-ink bg-destructive text-destructive-foreground shadow-slab-sm hover:brightness-110 focus-visible:ring-destructive/30 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none",
-        link: "text-primary underline-offset-4 hover:underline",
+          "border-ink bg-destructive text-destructive-foreground shadow-slab-sm hover:brightness-110 focus-visible:ring-destructive/30 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:border-ink disabled:bg-muted disabled:text-muted-foreground disabled:shadow-none disabled:translate-0",
+        link: "text-primary underline-offset-4 hover:underline disabled:text-muted-foreground",
       },
       size: {
         default:

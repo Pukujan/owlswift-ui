@@ -31,7 +31,7 @@ npx shadcn@latest add Pukujan/owlswift-ui/button Pukujan/owlswift-ui/card
 | Item | Type | What it does |
 |---|---|---|
 | `owlswift` | base | Theme tokens (Sticker as light, Poster as `.dark`, Studio as `data-theme="studio"`), slab utilities, colour blocks, heading style, Inter + Space Mono, all components and the agent skill |
-| `button`, `card`, `badge`, `input`, `textarea`, `tabs`, `dialog`, `select` | ui | Base UI components restyled as slabs |
+| `button`, `card`, `badge`, `input`, `textarea`, `tabs`, `dialog`, `select`, `progress`, `checkbox` | ui | Base UI components restyled as slabs |
 | `font-space-mono` | font | Space Mono as `--font-mono` (labels, badges, Poster buttons) |
 | `owlswift-rules` | file | `.claude/skills/owlswift-ui/SKILL.md`: the look, tokens and no-bloat rules for coding agents |
 | `theme-studio` | theme | Makes Studio the dark theme instead of Poster |
@@ -43,9 +43,10 @@ npx shadcn@latest add Pukujan/owlswift-ui/button Pukujan/owlswift-ui/card
 - `shadow-slab-sm`, `shadow-slab-md`, `shadow-slab-lg`: hard offset shadows (soft ones in Studio).
 - `tone-1` ... `tone-6`: flat colour-block cards; text and accent inside re-point to the block's ink.
 - `display-heading`, and `h1`-`h3` by default: the theme's display face, tracking and case.
+- `bg-success` / `text-success-foreground` for right and done states.
 - `text-accent-2`, `bg-scrim`, `font-button`.
 
-Components from the stock shadcn registry still pick up the colours. Give their outer surface `edge border-ink shadow-slab-md` to make them slabs.
+Components from the stock shadcn registry still pick up the colours. To make one a slab, edit its file in `components/ui/`: swap `border` for `edge` plus `border-ink` (or `border-input` for fields), and give floating surfaces `shadow-slab-md`.
 
 ## Working on the registry
 

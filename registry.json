@@ -38,6 +38,8 @@
         "Pukujan/owlswift-ui/tabs",
         "Pukujan/owlswift-ui/dialog",
         "Pukujan/owlswift-ui/select",
+        "Pukujan/owlswift-ui/progress",
+        "Pukujan/owlswift-ui/checkbox",
         "Pukujan/owlswift-ui/owlswift-rules"
       ],
       "cssVars": {
@@ -45,6 +47,8 @@
           "font-heading": "var(--font-sans)",
           "font-button": "var(--owl-button-font)",
           "color-destructive-foreground": "var(--destructive-foreground)",
+          "color-success": "var(--success)",
+          "color-success-foreground": "var(--success-foreground)",
           "color-ink": "var(--ink)",
           "color-accent-2": "var(--accent-2)",
           "color-scrim": "var(--scrim)",
@@ -69,6 +73,8 @@
           "accent-foreground": "#121212",
           "destructive": "#cc2b22",
           "destructive-foreground": "#ffffff",
+          "success": "#176f3d",
+          "success-foreground": "#ffffff",
           "border": "#121212",
           "input": "#121212",
           "ring": "#2f3cdc",
@@ -115,6 +121,8 @@
           "accent-foreground": "#f4efe1",
           "destructive": "#ff5f6d",
           "destructive-foreground": "#0e0e0d",
+          "success": "#5fd07a",
+          "success-foreground": "#0e0e0d",
           "border": "color-mix(in oklab, #f4efe1 70%, transparent)",
           "input": "color-mix(in oklab, #f4efe1 70%, transparent)",
           "ring": "#d9f05a",
@@ -182,6 +190,8 @@
           "--accent-foreground": "#f2efe8",
           "--destructive": "#ff5c50",
           "--destructive-foreground": "#0b0b0a",
+          "--success": "#7ee08a",
+          "--success-foreground": "#0b0b0a",
           "--border": "color-mix(in oklab, #f2efe8 15%, transparent)",
           "--input": "color-mix(in oklab, #f2efe8 15%, transparent)",
           "--ring": "#c6f432",
@@ -566,6 +576,41 @@
       ]
     },
     {
+      "name": "progress",
+      "type": "registry:ui",
+      "title": "Progress",
+      "description": "Owlswift slab progress: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "Owlswift slab checkbox: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "owlswift-rules",
       "type": "registry:file",
       "title": "Owlswift UI rules for agents",
@@ -601,6 +646,8 @@
           "accent-foreground": "#121212",
           "destructive": "#cc2b22",
           "destructive-foreground": "#ffffff",
+          "success": "#176f3d",
+          "success-foreground": "#ffffff",
           "border": "#121212",
           "input": "#121212",
           "ring": "#2f3cdc",
@@ -647,6 +694,8 @@
           "accent-foreground": "#f2efe8",
           "destructive": "#ff5c50",
           "destructive-foreground": "#0b0b0a",
+          "success": "#7ee08a",
+          "success-foreground": "#0b0b0a",
           "border": "color-mix(in oklab, #f2efe8 15%, transparent)",
           "input": "color-mix(in oklab, #f2efe8 15%, transparent)",
           "ring": "#c6f432",
