@@ -1,0 +1,674 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "owlswift",
+  "homepage": "https://github.com/Pukujan/owlswift-ui",
+  "items": [
+    {
+      "name": "owlswift",
+      "type": "registry:base",
+      "title": "Owlswift",
+      "description": "The Owlswift design system: Sticker (light) and Poster (dark) themes, a Studio option, slab components, colour blocks, fonts and agent rules.",
+      "extends": "none",
+      "config": {
+        "style": "base-nova",
+        "iconLibrary": "lucide",
+        "tailwind": {
+          "baseColor": "neutral"
+        },
+        "menuColor": "default",
+        "menuAccent": "bold"
+      },
+      "dependencies": [
+        "class-variance-authority",
+        "cn",
+        "tw-animate-css",
+        "shadcn",
+        "lucide-react",
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "utils",
+        "font-inter",
+        "Pukujan/owlswift-ui/font-space-mono",
+        "Pukujan/owlswift-ui/button",
+        "Pukujan/owlswift-ui/card",
+        "Pukujan/owlswift-ui/badge",
+        "Pukujan/owlswift-ui/input",
+        "Pukujan/owlswift-ui/textarea",
+        "Pukujan/owlswift-ui/tabs",
+        "Pukujan/owlswift-ui/dialog",
+        "Pukujan/owlswift-ui/select",
+        "Pukujan/owlswift-ui/owlswift-rules"
+      ],
+      "cssVars": {
+        "theme": {
+          "font-heading": "var(--font-sans)",
+          "font-button": "var(--owl-button-font)",
+          "color-destructive-foreground": "var(--destructive-foreground)",
+          "color-ink": "var(--ink)",
+          "color-accent-2": "var(--accent-2)",
+          "color-scrim": "var(--scrim)",
+          "shadow-slab-sm": "var(--slab-sm)",
+          "shadow-slab-md": "var(--slab-md)",
+          "shadow-slab-lg": "var(--slab-lg)"
+        },
+        "light": {
+          "background": "#faf8f3",
+          "foreground": "#121212",
+          "card": "#ffffff",
+          "card-foreground": "#121212",
+          "popover": "#ffffff",
+          "popover-foreground": "#121212",
+          "primary": "#2f3cdc",
+          "primary-foreground": "#ffffff",
+          "secondary": "#f1eee5",
+          "secondary-foreground": "#121212",
+          "muted": "#f1eee5",
+          "muted-foreground": "#5c5b57",
+          "accent": "#f1eee5",
+          "accent-foreground": "#121212",
+          "destructive": "#cc2b22",
+          "destructive-foreground": "#ffffff",
+          "border": "#121212",
+          "input": "#121212",
+          "ring": "#2f3cdc",
+          "chart-1": "#2f3cdc",
+          "chart-2": "#8f9cff",
+          "chart-3": "#ffc93c",
+          "chart-4": "#b28cff",
+          "chart-5": "#f26b2e",
+          "radius": "0.45rem",
+          "sidebar": "#ffffff",
+          "sidebar-foreground": "#121212",
+          "sidebar-primary": "#2f3cdc",
+          "sidebar-primary-foreground": "#ffffff",
+          "sidebar-accent": "#f1eee5",
+          "sidebar-accent-foreground": "#121212",
+          "sidebar-border": "#121212",
+          "sidebar-ring": "#2f3cdc",
+          "accent-2": "#d7322a",
+          "ink": "#121212",
+          "edge": "1.5px",
+          "slab-sm": "2px 2px 0 #121212",
+          "slab-md": "4px 4px 0 #121212",
+          "slab-lg": "6px 6px 0 #121212",
+          "scrim": "rgba(18,18,18,0.42)",
+          "owl-button-font": "var(--font-sans)",
+          "heading-case": "uppercase",
+          "heading-tracking": "-0.045em",
+          "heading-leading": "0.9"
+        },
+        "dark": {
+          "background": "#0e0e0d",
+          "foreground": "#f4efe1",
+          "card": "#1a1a18",
+          "card-foreground": "#f4efe1",
+          "popover": "#1a1a18",
+          "popover-foreground": "#f4efe1",
+          "primary": "#d9f05a",
+          "primary-foreground": "#0e0e0d",
+          "secondary": "#252522",
+          "secondary-foreground": "#f4efe1",
+          "muted": "#252522",
+          "muted-foreground": "#a19a87",
+          "accent": "#252522",
+          "accent-foreground": "#f4efe1",
+          "destructive": "#ff5f6d",
+          "destructive-foreground": "#0e0e0d",
+          "border": "color-mix(in oklab, #f4efe1 70%, transparent)",
+          "input": "color-mix(in oklab, #f4efe1 70%, transparent)",
+          "ring": "#d9f05a",
+          "chart-1": "#d9f05a",
+          "chart-2": "#6a58e6",
+          "chart-3": "#ffd23f",
+          "chart-4": "#cf55c4",
+          "chart-5": "#ea6c30",
+          "radius": "0.35rem",
+          "sidebar": "#1a1a18",
+          "sidebar-foreground": "#f4efe1",
+          "sidebar-primary": "#d9f05a",
+          "sidebar-primary-foreground": "#0e0e0d",
+          "sidebar-accent": "#252522",
+          "sidebar-accent-foreground": "#f4efe1",
+          "sidebar-border": "color-mix(in oklab, #f4efe1 70%, transparent)",
+          "sidebar-ring": "#d9f05a",
+          "accent-2": "#9a8cff",
+          "ink": "color-mix(in oklab, #f4efe1 70%, transparent)",
+          "edge": "1.5px",
+          "slab-sm": "3px 3px 0 #6a58e6",
+          "slab-md": "5px 5px 0 #6a58e6",
+          "slab-lg": "8px 8px 0 #cf55c4",
+          "scrim": "rgba(5,5,4,0.66)",
+          "owl-button-font": "var(--font-mono)",
+          "heading-case": "none",
+          "heading-tracking": "-0.055em",
+          "heading-leading": "0.92"
+        }
+      },
+      "css": {
+        "@import \"tw-animate-css\"": {},
+        "@import \"shadcn/tailwind.css\"": {},
+        "@utility edge": {
+          "border-width": "var(--edge)"
+        },
+        "@utility edge-t": {
+          "border-top-width": "var(--edge)"
+        },
+        "@utility edge-b": {
+          "border-bottom-width": "var(--edge)"
+        },
+        "@utility display-heading": {
+          "font-family": "var(--font-heading)",
+          "font-weight": "700",
+          "letter-spacing": "var(--heading-tracking)",
+          "line-height": "var(--heading-leading)",
+          "text-transform": "var(--heading-case)"
+        },
+        ":root[data-theme=\"studio\"]": {
+          "color-scheme": "dark",
+          "--background": "#0b0b0a",
+          "--foreground": "#f2efe8",
+          "--card": "#151513",
+          "--card-foreground": "#f2efe8",
+          "--popover": "#151513",
+          "--popover-foreground": "#f2efe8",
+          "--primary": "#c6f432",
+          "--primary-foreground": "#0b0b0a",
+          "--secondary": "#1c1b18",
+          "--secondary-foreground": "#f2efe8",
+          "--muted": "#1c1b18",
+          "--muted-foreground": "#8f8b82",
+          "--accent": "#1c1b18",
+          "--accent-foreground": "#f2efe8",
+          "--destructive": "#ff5c50",
+          "--destructive-foreground": "#0b0b0a",
+          "--border": "color-mix(in oklab, #f2efe8 15%, transparent)",
+          "--input": "color-mix(in oklab, #f2efe8 15%, transparent)",
+          "--ring": "#c6f432",
+          "--chart-1": "#c6f432",
+          "--chart-2": "#3aa7ff",
+          "--chart-3": "#ffc857",
+          "--chart-4": "#a78bfa",
+          "--chart-5": "#ff8a4c",
+          "--radius": "0.6rem",
+          "--accent-2": "#3aa7ff",
+          "--ink": "color-mix(in oklab, #f2efe8 15%, transparent)",
+          "--edge": "1px",
+          "--slab-sm": "0 2px 10px rgba(0,0,0,0.35)",
+          "--slab-md": "0 12px 40px rgba(0,0,0,0.45)",
+          "--slab-lg": "0 24px 80px rgba(0,0,0,0.6), 0 0 60px -20px rgba(198,244,50,0.25)",
+          "--scrim": "rgba(5,5,4,0.62)",
+          "--owl-button-font": "var(--font-sans)",
+          "--heading-case": "none",
+          "--heading-tracking": "-0.03em",
+          "--heading-leading": "0.95"
+        },
+        "@layer base": {
+          "*": {
+            "@apply border-border outline-ring/50": {}
+          },
+          "body": {
+            "@apply bg-background text-foreground font-sans": {}
+          },
+          "h1, h2, h3": {
+            "font-family": "var(--font-heading)",
+            "font-weight": "700",
+            "letter-spacing": "var(--heading-tracking)",
+            "line-height": "var(--heading-leading)",
+            "text-transform": "var(--heading-case)"
+          },
+          "button:not(:disabled), [role='button']:not(:disabled)": {
+            "cursor": "pointer"
+          }
+        },
+        "@layer components": {
+          ".tone-1": {
+            "--card": "#2f3cdc",
+            "--card-foreground": "#ffffff",
+            "--foreground": "#ffffff",
+            "--muted-foreground": "#ffffff",
+            "--primary": "#ffd34d",
+            "--primary-foreground": "#2f3cdc",
+            "background-color": "#2f3cdc",
+            "color": "#ffffff"
+          },
+          ".tone-2": {
+            "--card": "#ffc93c",
+            "--card-foreground": "#121212",
+            "--foreground": "#121212",
+            "--muted-foreground": "#121212",
+            "--primary": "#121212",
+            "--primary-foreground": "#ffc93c",
+            "background-color": "#ffc93c",
+            "color": "#121212"
+          },
+          ".tone-3": {
+            "--card": "#f39ac3",
+            "--card-foreground": "#121212",
+            "--foreground": "#121212",
+            "--muted-foreground": "#121212",
+            "--primary": "#121212",
+            "--primary-foreground": "#f39ac3",
+            "background-color": "#f39ac3",
+            "color": "#121212"
+          },
+          ".tone-4": {
+            "--card": "#8f9cff",
+            "--card-foreground": "#121212",
+            "--foreground": "#121212",
+            "--muted-foreground": "#121212",
+            "--primary": "#121212",
+            "--primary-foreground": "#8f9cff",
+            "background-color": "#8f9cff",
+            "color": "#121212"
+          },
+          ".tone-5": {
+            "--card": "#f26b2e",
+            "--card-foreground": "#121212",
+            "--foreground": "#121212",
+            "--muted-foreground": "#121212",
+            "--primary": "#121212",
+            "--primary-foreground": "#f26b2e",
+            "background-color": "#f26b2e",
+            "color": "#121212"
+          },
+          ".tone-6": {
+            "--card": "#1a7748",
+            "--card-foreground": "#ffffff",
+            "--foreground": "#ffffff",
+            "--muted-foreground": "#ffffff",
+            "--primary": "#ffffff",
+            "--primary-foreground": "#1a7748",
+            "background-color": "#1a7748",
+            "color": "#ffffff"
+          },
+          ".dark .tone-1": {
+            "--card": "#d9f05a",
+            "--card-foreground": "#0e0e0d",
+            "--foreground": "#0e0e0d",
+            "--muted-foreground": "#0e0e0d",
+            "--primary": "#0e0e0d",
+            "--primary-foreground": "#d9f05a",
+            "background-color": "#d9f05a",
+            "color": "#0e0e0d"
+          },
+          ".dark .tone-2": {
+            "--card": "#5c49d6",
+            "--card-foreground": "#f4efe1",
+            "--foreground": "#f4efe1",
+            "--muted-foreground": "#f4efe1",
+            "--primary": "#ffd23f",
+            "--primary-foreground": "#5c49d6",
+            "background-color": "#5c49d6",
+            "color": "#f4efe1"
+          },
+          ".dark .tone-3": {
+            "--card": "#ffd23f",
+            "--card-foreground": "#0e0e0d",
+            "--foreground": "#0e0e0d",
+            "--muted-foreground": "#0e0e0d",
+            "--primary": "#0e0e0d",
+            "--primary-foreground": "#ffd23f",
+            "background-color": "#ffd23f",
+            "color": "#0e0e0d"
+          },
+          ".dark .tone-4": {
+            "--card": "#cf55c4",
+            "--card-foreground": "#0e0e0d",
+            "--foreground": "#0e0e0d",
+            "--muted-foreground": "#0e0e0d",
+            "--primary": "#0e0e0d",
+            "--primary-foreground": "#cf55c4",
+            "background-color": "#cf55c4",
+            "color": "#0e0e0d"
+          },
+          ".dark .tone-5": {
+            "--card": "#ea6c30",
+            "--card-foreground": "#0e0e0d",
+            "--foreground": "#0e0e0d",
+            "--muted-foreground": "#0e0e0d",
+            "--primary": "#0e0e0d",
+            "--primary-foreground": "#ea6c30",
+            "background-color": "#ea6c30",
+            "color": "#0e0e0d"
+          },
+          ".dark .tone-6": {
+            "--card": "#e8dfc6",
+            "--card-foreground": "#183d1b",
+            "--foreground": "#183d1b",
+            "--muted-foreground": "#183d1b",
+            "--primary": "#183d1b",
+            "--primary-foreground": "#e8dfc6",
+            "background-color": "#e8dfc6",
+            "color": "#183d1b"
+          },
+          ":root[data-theme=\"studio\"] .tone-1": {
+            "--card": "#151513",
+            "--card-foreground": "#f2efe8",
+            "--foreground": "#f2efe8",
+            "--muted-foreground": "#f2efe8",
+            "--primary": "#c6f432",
+            "--primary-foreground": "#151513",
+            "background-color": "#151513",
+            "color": "#f2efe8"
+          },
+          ":root[data-theme=\"studio\"] .tone-2": {
+            "--card": "#151513",
+            "--card-foreground": "#f2efe8",
+            "--foreground": "#f2efe8",
+            "--muted-foreground": "#f2efe8",
+            "--primary": "#c6f432",
+            "--primary-foreground": "#151513",
+            "background-color": "#151513",
+            "color": "#f2efe8"
+          },
+          ":root[data-theme=\"studio\"] .tone-3": {
+            "--card": "#151513",
+            "--card-foreground": "#f2efe8",
+            "--foreground": "#f2efe8",
+            "--muted-foreground": "#f2efe8",
+            "--primary": "#c6f432",
+            "--primary-foreground": "#151513",
+            "background-color": "#151513",
+            "color": "#f2efe8"
+          },
+          ":root[data-theme=\"studio\"] .tone-4": {
+            "--card": "#151513",
+            "--card-foreground": "#f2efe8",
+            "--foreground": "#f2efe8",
+            "--muted-foreground": "#f2efe8",
+            "--primary": "#c6f432",
+            "--primary-foreground": "#151513",
+            "background-color": "#151513",
+            "color": "#f2efe8"
+          },
+          ":root[data-theme=\"studio\"] .tone-5": {
+            "--card": "#151513",
+            "--card-foreground": "#f2efe8",
+            "--foreground": "#f2efe8",
+            "--muted-foreground": "#f2efe8",
+            "--primary": "#c6f432",
+            "--primary-foreground": "#151513",
+            "background-color": "#151513",
+            "color": "#f2efe8"
+          },
+          ":root[data-theme=\"studio\"] .tone-6": {
+            "--card": "#151513",
+            "--card-foreground": "#f2efe8",
+            "--foreground": "#f2efe8",
+            "--muted-foreground": "#f2efe8",
+            "--primary": "#c6f432",
+            "--primary-foreground": "#151513",
+            "background-color": "#151513",
+            "color": "#f2efe8"
+          }
+        }
+      }
+    },
+    {
+      "name": "font-space-mono",
+      "type": "registry:font",
+      "title": "Space Mono",
+      "font": {
+        "family": "'Space Mono', monospace",
+        "provider": "google",
+        "import": "Space_Mono",
+        "variable": "--font-mono",
+        "weight": [
+          "400",
+          "700"
+        ],
+        "subsets": [
+          "latin"
+        ],
+        "dependency": "@fontsource/space-mono"
+      }
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Owlswift slab button: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Owlswift slab card: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Owlswift slab badge: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Owlswift slab input: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Owlswift slab textarea: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/textarea.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Owlswift slab tabs: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "Owlswift slab dialog: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "Pukujan/owlswift-ui/button"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "Owlswift slab select: inked edge, hard offset shadow, theme tokens only.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "owlswift-rules",
+      "type": "registry:file",
+      "title": "Owlswift UI rules for agents",
+      "description": "A Claude Code skill that tells coding agents how to build screens in the Owlswift look.",
+      "files": [
+        {
+          "path": "registry/skill/SKILL.md",
+          "type": "registry:file",
+          "target": "~/.claude/skills/owlswift-ui/SKILL.md"
+        }
+      ]
+    },
+    {
+      "name": "theme-studio",
+      "type": "registry:theme",
+      "title": "Studio",
+      "description": "Owlswift Studio as the dark theme: dark lab, one electric lime, soft edges.",
+      "cssVars": {
+        "light": {
+          "background": "#faf8f3",
+          "foreground": "#121212",
+          "card": "#ffffff",
+          "card-foreground": "#121212",
+          "popover": "#ffffff",
+          "popover-foreground": "#121212",
+          "primary": "#2f3cdc",
+          "primary-foreground": "#ffffff",
+          "secondary": "#f1eee5",
+          "secondary-foreground": "#121212",
+          "muted": "#f1eee5",
+          "muted-foreground": "#5c5b57",
+          "accent": "#f1eee5",
+          "accent-foreground": "#121212",
+          "destructive": "#cc2b22",
+          "destructive-foreground": "#ffffff",
+          "border": "#121212",
+          "input": "#121212",
+          "ring": "#2f3cdc",
+          "chart-1": "#2f3cdc",
+          "chart-2": "#8f9cff",
+          "chart-3": "#ffc93c",
+          "chart-4": "#b28cff",
+          "chart-5": "#f26b2e",
+          "radius": "0.45rem",
+          "sidebar": "#ffffff",
+          "sidebar-foreground": "#121212",
+          "sidebar-primary": "#2f3cdc",
+          "sidebar-primary-foreground": "#ffffff",
+          "sidebar-accent": "#f1eee5",
+          "sidebar-accent-foreground": "#121212",
+          "sidebar-border": "#121212",
+          "sidebar-ring": "#2f3cdc",
+          "accent-2": "#d7322a",
+          "ink": "#121212",
+          "edge": "1.5px",
+          "slab-sm": "2px 2px 0 #121212",
+          "slab-md": "4px 4px 0 #121212",
+          "slab-lg": "6px 6px 0 #121212",
+          "scrim": "rgba(18,18,18,0.42)",
+          "owl-button-font": "var(--font-sans)",
+          "heading-case": "uppercase",
+          "heading-tracking": "-0.045em",
+          "heading-leading": "0.9"
+        },
+        "dark": {
+          "background": "#0b0b0a",
+          "foreground": "#f2efe8",
+          "card": "#151513",
+          "card-foreground": "#f2efe8",
+          "popover": "#151513",
+          "popover-foreground": "#f2efe8",
+          "primary": "#c6f432",
+          "primary-foreground": "#0b0b0a",
+          "secondary": "#1c1b18",
+          "secondary-foreground": "#f2efe8",
+          "muted": "#1c1b18",
+          "muted-foreground": "#8f8b82",
+          "accent": "#1c1b18",
+          "accent-foreground": "#f2efe8",
+          "destructive": "#ff5c50",
+          "destructive-foreground": "#0b0b0a",
+          "border": "color-mix(in oklab, #f2efe8 15%, transparent)",
+          "input": "color-mix(in oklab, #f2efe8 15%, transparent)",
+          "ring": "#c6f432",
+          "chart-1": "#c6f432",
+          "chart-2": "#3aa7ff",
+          "chart-3": "#ffc857",
+          "chart-4": "#a78bfa",
+          "chart-5": "#ff8a4c",
+          "radius": "0.6rem",
+          "accent-2": "#3aa7ff",
+          "ink": "color-mix(in oklab, #f2efe8 15%, transparent)",
+          "edge": "1px",
+          "slab-sm": "0 2px 10px rgba(0,0,0,0.35)",
+          "slab-md": "0 12px 40px rgba(0,0,0,0.45)",
+          "slab-lg": "0 24px 80px rgba(0,0,0,0.6), 0 0 60px -20px rgba(198,244,50,0.25)",
+          "scrim": "rgba(5,5,4,0.62)",
+          "owl-button-font": "var(--font-sans)",
+          "heading-case": "none",
+          "heading-tracking": "-0.03em",
+          "heading-leading": "0.95"
+        }
+      }
+    }
+  ]
+}
