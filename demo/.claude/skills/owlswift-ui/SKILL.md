@@ -40,9 +40,9 @@ Every state stays a readable slab. Never fade a control or its text with `opacit
 - Selected: fill it, `bg-primary text-primary-foreground`, and keep the shadow.
 - After an answer is checked: the right one turns `bg-success text-success-foreground`, a wrong pick `bg-destructive text-destructive-foreground`, and the rest stay at full ink with `shadow-none`. Mark right and wrong with an icon (`CheckIcon`, `XIcon`) as well as colour.
 - Feedback is a slab, not loose text: a card in the outcome colour with an icon and a short phrase, sitting above the primary action.
-- The primary action follows the outcome: after a right answer it moves forward (Continue, Next); retry is offered only after a wrong one. If there is nowhere to go yet, the action still says what comes next.
+- The primary action follows the outcome and, once the outcome is known, is never disabled: after a right answer it moves forward (Continue, Next) and stays live even in a demo with nowhere to go; retry is offered only after a wrong one.
 - Done items (ticked habits, finished steps) keep readable text: `text-muted-foreground` with `line-through` at most, never fainter.
-- Every mark carries its meaning: a row of day tiles shows the day letters, a number with an icon is a labelled badge (`5 day streak`) or sits behind an (i).
+- Every mark carries its meaning once, not on every row: a row of day tiles shows the day letters; a number repeated per row (streaks, counts) is just its icon and the number, explained once by a header badge or an (i).
 
 ## No bloat
 
@@ -56,4 +56,5 @@ Every state stays a readable slab. Never fade a control or its text with `opacit
 - Phone first: works at 375px with 16px side gutters and no sideways scroll, then 768px and desktop.
 - The main action sits under the thumb on phones. Panels and menus open next to their trigger.
 - Sticky bars are opaque.
+- Main text never truncates. A badge holds an icon and a number or one short word; anything longer goes on its own line or behind an (i).
 - Respect reduced motion; motion is short and eased.
